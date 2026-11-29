@@ -19,6 +19,7 @@ Linux Mint / Cinnamon 动态壁纸扩展。基于 [cinnamon-dynamic-wallpaper](h
 ## 安装
 
 ```bash
+git clone https://github.com/LightPolarisCN/cinnamon-seasonal-wallpaper.git
 cd cinnamon-seasonal-wallpaper
 ./install.sh
 ```
