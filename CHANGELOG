@@ -1,0 +1,11 @@
+# Changelog
+
+## 1.0.0
+
+- Forked from cinnamon-dynamic-wallpaper by TobiZog
+- Added four independent wallpaper sets for spring, summer, autumn and winter
+- Seasonal calendar: meteorological, astronomical, or custom MM-DD
+- Hemisphere: north, south, or auto from latitude
+- Desktop notification when the season changes
+- Fallback placeholder images for each season
+- Reuses included image sets from the original extension when they are installed

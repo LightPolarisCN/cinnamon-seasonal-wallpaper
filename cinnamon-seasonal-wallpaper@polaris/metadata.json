@@ -1,0 +1,18 @@
+{
+	"external-configuration-app": "src/main.py",
+	"uuid": "cinnamon-seasonal-wallpaper@polaris",
+	"name": "Cinnamon Seasonal Wallpaper",
+	"description": "Dynamic desktop backgrounds based on time of day, with a dedicated wallpaper set for spring, summer, autumn and winter. Based on Cinnamon Dynamic Wallpaper by TobiZog.",
+	"version": "1.0.0",
+	"multiversion": true,
+	"cinnamon-version": [
+		"5.4",
+		"5.6",
+		"5.8",
+		"6.0",
+		"6.2",
+		"6.4"
+	],
+	"max-instances": 1,
+	"url": "https://github.com/TobiZog/cinnamon-dynamic-wallpaper"
+}

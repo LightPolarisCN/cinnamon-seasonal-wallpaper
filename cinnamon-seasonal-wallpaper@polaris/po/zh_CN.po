@@ -1,0 +1,445 @@
+# Chinese translations for cinnamon-seasonal-wallpaper@polaris.
+# Copyright (C) 2026 polaris
+# This file is distributed under the same license as the cinnamon-seasonal-wallpaper package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cinnamon-seasonal-wallpaper@polaris 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-22 00:00+0800\n"
+"PO-Revision-Date: 2026-10-22 00:00+0800\n"
+"Last-Translator: polaris\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. metadata.json->name
+#: 5.4/extension.js:23 5.4/res/preferences.glade:109
+msgid "Cinnamon Seasonal Wallpaper"
+msgstr "Cinnamon 四季壁纸"
+
+#. metadata.json->description
+msgid "Dynamic desktop backgrounds based on time of day, with a dedicated wallpaper set for spring, summer, autumn and winter. Based on Cinnamon Dynamic Wallpaper by TobiZog."
+msgstr "按一天中的时段切换桌面壁纸，并为春、夏、秋、冬各准备一套图。基于 TobiZog 的 Cinnamon Dynamic Wallpaper。"
+
+#: 5.4/extension.js:54
+msgid "Welcome to Cinnamon Seasonal Wallpaper"
+msgstr "欢迎使用 Cinnamon 四季壁纸"
+
+#: 5.4/extension.js:55
+msgid "Open the settings to assign a wallpaper set for each season"
+msgstr "打开设置，为每个季节指定一套壁纸"
+
+#: 5.4/extension.js:61
+msgid "imagemagick is not installed"
+msgstr "未安装 imagemagick"
+
+#: 5.4/extension.js:62
+msgid "Please install the package manually for HEIC import"
+msgstr "请手动安装该软件包后再导入 HEIC 文件"
+
+#: 5.4/extension.js:91
+msgid "Error!"
+msgstr "出错了！"
+
+#: 5.4/extension.js:92
+msgid "Cinnamon Seasonal Wallpaper got an error while running the loop script."
+msgstr "Cinnamon 四季壁纸在运行循环脚本时出错。"
+
+#: 5.4/extension.js:112
+msgid "Open settings"
+msgstr "打开设置"
+
+#: 5.4/src/model/main_view_model.py
+msgid "Season changed"
+msgstr "季节已切换"
+
+#: 5.4/src/model/main_view_model.py
+msgid "Now using the %s wallpaper set."
+msgstr "当前使用%s壁纸。"
+
+#: 5.4/src/model/main_view_model.py
+msgid "northern hemisphere"
+msgstr "北半球"
+
+#: 5.4/src/model/main_view_model.py
+msgid "southern hemisphere"
+msgstr "南半球"
+
+#: 5.4/src/model/main_view_model.py
+msgid "Today %(date)s · %(season)s (%(hemisphere)s) · %(count)d images in %(folder)s"
+msgstr "今天 %(date)s · %(season)s（%(hemisphere)s）· %(folder)s 中有 %(count)d 张图片"
+
+#: 5.4/src/view/dialogs.py
+msgid "Please choose a folder with images"
+msgstr "请选择一个包含图片的文件夹"
+
+#: 5.4/src/view/dialogs.py
+msgid "Select"
+msgstr "选择"
+
+#: 5.4/src/view/main_window.py
+msgid "Centered"
+msgstr "居中"
+
+#: 5.4/src/view/main_window.py
+msgid "Scaled"
+msgstr "缩放"
+
+#: 5.4/src/view/main_window.py
+msgid "Stretched"
+msgstr "拉伸"
+
+#: 5.4/src/view/main_window.py
+msgid "Zoom"
+msgstr "缩放填充"
+
+#: 5.4/src/view/main_window.py
+msgid "Spanned"
+msgstr "跨屏"
+
+#: 5.4/src/view/main_window.py
+msgid "Error during extraction!"
+msgstr "解压失败！"
+
+#: 5.4/src/view/main_window.py
+msgid "No image files found!"
+msgstr "没有找到图片文件！"
+
+#: 5.4/src/view/main_window.py
+msgid "Latitude: %s, Longitude: %s"
+msgstr "纬度：%s，经度：%s"
+
+#: 5.4/src/view/main_window.py
+msgid "Error during fetching location. Are you connected to the network?"
+msgstr "获取位置失败。请检查网络连接。"
+
+#: 5.4/src/view/main_window.py
+msgid "Latitude: ?, Longitude: ?"
+msgstr "纬度：?，经度：?"
+
+#: 5.4/src/view/main_window.py
+msgid "Meteorological"
+msgstr "气象学"
+
+#: 5.4/src/view/main_window.py
+msgid "Astronomical"
+msgstr "天文学"
+
+#: 5.4/src/view/main_window.py
+msgid "Custom"
+msgstr "自定义"
+
+#: 5.4/src/view/main_window.py
+msgid "Auto"
+msgstr "自动"
+
+#: 5.4/src/view/main_window.py
+msgid "North"
+msgstr "北半球"
+
+#: 5.4/src/view/main_window.py
+msgid "South"
+msgstr "南半球"
+
+#: 5.4/src/view/main_window.py
+msgid "(not selected)"
+msgstr "（未选择）"
+
+#: 5.4/src/view/main_window.py
+msgid "  ← current"
+msgstr "  ← 当前"
+
+#: 5.4/src/view/main_window.py
+msgid "%d images · %s%s"
+msgstr "%d 张图片 · %s%s"
+
+#: 5.4/src/view/main_window.py
+msgid "Error on apply the settings. Please check the settings and contact the developer."
+msgstr "应用设置时出错。请检查设置，必要时联系开发者。"
+
+#: 5.4/res/preferences.glade
+msgid "Four seasons"
+msgstr "四季"
+
+#: 5.4/res/preferences.glade
+msgid "Assign a wallpaper set for each season, or turn seasons off and use one set all year. Daytime still switches across 10 periods; the time ranges are on the Location & Times page."
+msgstr "可为春、夏、秋、冬各指定一套壁纸；也可关掉四季，全年使用同一套。一天之内仍按 10 个时段切换；具体时间范围在「位置与时间」页设置。"
+
+#: 5.4/res/preferences.glade
+msgid "These 10 thumbnails follow the currently active wallpaper set. Built-in image sets map automatically; a custom source folder lets you pick a file for each period."
+msgstr "这 10 张缩略图对应当前生效的壁纸。内置图集会自动按时段映射；自定义源文件夹则可手动为每个时段选图。"
+
+#: 5.4/res/preferences.glade
+msgid "Wallpapers"
+msgstr "壁纸"
+
+#: 5.4/src/view/main_window.py
+msgid "Daytime preview · %s"
+msgstr "日间预览 · %s"
+
+#: 5.4/res/preferences.glade
+msgid "Enable seasonal wallpaper sets"
+msgstr "启用四季壁纸"
+
+#: 5.4/res/preferences.glade
+msgid "Season calendar"
+msgstr "季节历法"
+
+#: 5.4/res/preferences.glade
+msgid "Hemisphere"
+msgstr "半球"
+
+#: 5.4/res/preferences.glade
+msgid "Notify when the season changes"
+msgstr "季节切换时通知"
+
+#: 5.4/res/preferences.glade
+msgid "Spring start (MM-DD)"
+msgstr "春季开始（月-日）"
+
+#: 5.4/res/preferences.glade
+msgid "Summer start (MM-DD)"
+msgstr "夏季开始（月-日）"
+
+#: 5.4/res/preferences.glade
+msgid "Autumn start (MM-DD)"
+msgstr "秋季开始（月-日）"
+
+#: 5.4/res/preferences.glade
+msgid "Winter start (MM-DD)"
+msgstr "冬季开始（月-日）"
+
+#: 5.4/res/preferences.glade
+msgid "Wallpaper set per season"
+msgstr "各季节壁纸"
+
+#: 5.4/res/preferences.glade
+msgid "Image Set"
+msgstr "图集"
+
+#: 5.4/res/preferences.glade
+msgid "Source Folder"
+msgstr "源文件夹"
+
+#: 5.4/res/preferences.glade
+msgid "Select an image set"
+msgstr "选择图集"
+
+#: 5.4/res/preferences.glade
+msgid "Select a source folder"
+msgstr "选择源文件夹"
+
+#: 5.4/res/preferences.glade
+msgid "Open file selection dialog"
+msgstr "打开文件选择对话框"
+
+#: 5.4/res/preferences.glade
+msgid "Spring"
+msgstr "春季"
+
+#: 5.4/res/preferences.glade
+msgid "Summer"
+msgstr "夏季"
+
+#: 5.4/res/preferences.glade
+msgid "Autumn"
+msgstr "秋季"
+
+#: 5.4/res/preferences.glade
+msgid "Winter"
+msgstr "冬季"
+
+#: 5.4/res/preferences.glade
+msgid "Seasons"
+msgstr "季节"
+
+#: 5.4/res/preferences.glade
+msgid "Image Source"
+msgstr "图片来源"
+
+#: 5.4/res/preferences.glade
+msgid "Please install 'imagemagick' manually and reopen this configuration window"
+msgstr "请先手动安装 imagemagick，然后重新打开此配置窗口"
+
+#: 5.4/res/preferences.glade
+msgid "HEIC file"
+msgstr "HEIC 文件"
+
+#: 5.4/res/preferences.glade
+msgid "Select a heic file to import"
+msgstr "选择要导入的 HEIC 文件"
+
+#: 5.4/res/preferences.glade
+msgid "Image Selection"
+msgstr "图片选择"
+
+#: 5.4/res/preferences.glade
+msgid "Image Configuration"
+msgstr "图片配置"
+
+#: 5.4/res/preferences.glade
+msgid "Period estimation"
+msgstr "时段计算"
+
+#: 5.4/res/preferences.glade
+msgid "Use Network Location"
+msgstr "使用网络定位"
+
+#: 5.4/res/preferences.glade
+msgid "Custom Location"
+msgstr "自定义位置"
+
+#: 5.4/res/preferences.glade
+msgid "Custom Time Periods"
+msgstr "自定义时段"
+
+#: 5.4/res/preferences.glade
+msgid "Location estimation"
+msgstr "位置估算"
+
+#: 5.4/res/preferences.glade
+msgid "Interval time to refresh location via network (min)"
+msgstr "网络刷新位置的间隔（分钟）"
+
+#: 5.4/res/preferences.glade
+msgid "Location provider"
+msgstr "定位服务"
+
+#: 5.4/res/preferences.glade
+msgid "Latitude"
+msgstr "纬度"
+
+#: 5.4/res/preferences.glade
+msgid "Longitude"
+msgstr "经度"
+
+#: 5.4/res/preferences.glade
+msgid "Period 1"
+msgstr "时段 1"
+
+#: 5.4/res/preferences.glade
+msgid "Period 2"
+msgstr "时段 2"
+
+#: 5.4/res/preferences.glade
+msgid "Period 3"
+msgstr "时段 3"
+
+#: 5.4/res/preferences.glade
+msgid "Period 4"
+msgstr "时段 4"
+
+#: 5.4/res/preferences.glade
+msgid "Period 5"
+msgstr "时段 5"
+
+#: 5.4/res/preferences.glade
+msgid "Period 6"
+msgstr "时段 6"
+
+#: 5.4/res/preferences.glade
+msgid "Period 7"
+msgstr "时段 7"
+
+#: 5.4/res/preferences.glade
+msgid "Period 8"
+msgstr "时段 8"
+
+#: 5.4/res/preferences.glade
+msgid "Period 9"
+msgstr "时段 9"
+
+#: 5.4/res/preferences.glade
+msgid "Period 10"
+msgstr "时段 10"
+
+#: 5.4/res/preferences.glade
+msgid "Location & Times"
+msgstr "位置与时间"
+
+#: 5.4/res/preferences.glade
+msgid "Scaling"
+msgstr "缩放方式"
+
+#: 5.4/res/preferences.glade
+msgid "Picture aspect"
+msgstr "图片适应"
+
+#: 5.4/res/preferences.glade
+msgid "Login Screen"
+msgstr "登录界面"
+
+#: 5.4/res/preferences.glade
+msgid "Set the background image as Login Screen background"
+msgstr "将当前壁纸同时用于登录界面"
+
+#: 5.4/res/preferences.glade
+msgid "Dynamic Background color"
+msgstr "动态背景色"
+
+#: 5.4/res/preferences.glade
+msgid "Use dynamic Background color to create a gradient"
+msgstr "根据壁纸生成动态渐变背景色"
+
+#: 5.4/res/preferences.glade
+msgid "Behaviour"
+msgstr "行为"
+
+#: 5.4/res/preferences.glade
+msgid "About the project"
+msgstr "关于本项目"
+
+#: 5.4/res/preferences.glade
+msgid "This extension is based on Cinnamon Dynamic Wallpaper by TobiZog. It still switches the desktop background across 10 daytime periods, and adds a dedicated wallpaper set for spring, summer, autumn and winter."
+msgstr "本扩展基于 TobiZog 的 Cinnamon Dynamic Wallpaper。仍按一天 10 个时段切换桌面壁纸，并为春、夏、秋、冬各增加一套独立图源。"
+
+#: 5.4/res/preferences.glade
+msgid "Original extension by TobiZog. Seasonal wallpaper sets added by polaris."
+msgstr "原扩展作者 TobiZog。四季壁纸由 polaris 增加。"
+
+#: 5.4/res/preferences.glade
+msgid "If you need more information or want to rate the extension, you can visit the Cinnamon Spices Website."
+msgstr "需要更多信息或想给扩展评分，可以访问 Cinnamon Spices 网站。"
+
+#: 5.4/res/preferences.glade
+msgid "Cinnamon Dynamic Wallpaper at Cinnamon Spices Website"
+msgstr "在 Cinnamon Spices 查看原扩展"
+
+#: 5.4/res/preferences.glade
+msgid "Source Code"
+msgstr "源代码"
+
+#: 5.4/res/preferences.glade
+msgid "This project is Open Source. You can take a look inside the whole source code of this extension on GitHub."
+msgstr "本项目开源。可在 GitHub 查看完整源代码。"
+
+#: 5.4/res/preferences.glade
+msgid "Source Code on GitHub"
+msgstr "在 GitHub 查看源代码"
+
+#: 5.4/res/preferences.glade
+msgid "Issues and Enhancements"
+msgstr "问题与改进"
+
+#: 5.4/res/preferences.glade
+msgid "Do you find an issue? Or want a new feature? Go to the GitHub repository and create a new issue."
+msgstr "发现问题或想要新功能？请到 GitHub 仓库提交 issue。"
+
+#: 5.4/res/preferences.glade
+msgid "Create a new issue on GitHub"
+msgstr "在 GitHub 提交 issue"
+
+#: 5.4/res/preferences.glade
+msgid "About"
+msgstr "关于"
+
+#: 5.4/res/preferences.glade
+msgid "Apply and close this window"
+msgstr "应用并关闭窗口"
+
+#: 5.4/res/preferences.glade
+msgid "Apply the settings without closing this window"
+msgstr "应用设置但不关闭窗口"

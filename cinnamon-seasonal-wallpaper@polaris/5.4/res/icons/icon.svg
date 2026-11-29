@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9a9996"/>
+      <stop offset="1" stop-color="#5e5c64"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="16" fill="url(#frame)"/>
+  <rect x="12" y="12" width="104" height="104" rx="12" fill="#1a1a1a"/>
+  <!-- Spring -->
+  <rect x="12" y="12" width="52" height="52" fill="#7cb342"/>
+  <circle cx="30" cy="30" r="10" fill="#fff59d"/>
+  <path d="M48 52 C44 40 36 38 28 44 C36 42 42 48 48 52 Z" fill="#e8f5e9"/>
+  <!-- Summer -->
+  <rect x="64" y="12" width="52" height="52" fill="#039be5"/>
+  <circle cx="90" cy="30" r="12" fill="#ffd54f"/>
+  <rect x="64" y="48" width="52" height="16" fill="#0288d1"/>
+  <!-- Autumn -->
+  <rect x="12" y="64" width="52" height="52" fill="#ef6c00"/>
+  <circle cx="28" cy="80" r="8" fill="#ffe082"/>
+  <path d="M44 78 C38 90 28 96 20 100 C32 92 40 88 48 78 Z" fill="#bf360c"/>
+  <path d="M50 86 C42 98 30 104 22 108 C36 100 44 96 52 86 Z" fill="#8d6e63"/>
+  <!-- Winter -->
+  <rect x="64" y="64" width="52" height="52" fill="#3949ab"/>
+  <circle cx="98" cy="80" r="9" fill="#eceff1"/>
+  <path d="M64 104 L116 104 L116 116 L64 116 Z" fill="#cfd8dc"/>
+  <circle cx="76" cy="90" r="3" fill="#ffffff"/>
+  <circle cx="88" cy="96" r="2.5" fill="#ffffff"/>
+  <circle cx="104" cy="92" r="2" fill="#ffffff"/>
+</svg>

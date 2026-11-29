@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+src/time_bar.svg
+src/time_bar_polylines.svg
+slick-greeter.conf
