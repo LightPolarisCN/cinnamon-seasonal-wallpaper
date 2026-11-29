@@ -19,6 +19,7 @@ Within a day it still changes with sunrise/sunset (or custom periods); once a se
 ## Installation
 
 ```bash
+git clone https://github.com/LightPolarisCN/cinnamon-seasonal-wallpaper.git
 cd cinnamon-seasonal-wallpaper
 ./install.sh
 ```
