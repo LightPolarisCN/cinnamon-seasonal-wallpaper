@@ -1,85 +1,87 @@
 # Cinnamon Seasonal Wallpaper
 
-Linux Mint / Cinnamon 动态壁纸扩展。基于 [cinnamon-dynamic-wallpaper](https://github.com/TobiZog/cinnamon-dynamic-wallpaper)，在原有「一天 10 个时段」切换之上，增加春、夏、秋、冬四套独立壁纸。
+English | [简体中文](README_CN.md)
 
-一天之内仍按日出日落（或自定义时段）换图；跨过季节分界后，整套图源会切到对应季节。
+A dynamic wallpaper extension for Linux Mint / Cinnamon. Based on [cinnamon-dynamic-wallpaper](https://github.com/TobiZog/cinnamon-dynamic-wallpaper), it adds four independent wallpaper sets for spring, summer, autumn and winter on top of the original "10 time periods a day" switching.
 
-## 功能
+Within a day it still changes with sunrise/sunset (or custom periods); once a season boundary is crossed, the whole wallpaper set switches to the matching season.
 
-- 春 / 夏 / 秋 / 冬各自一套壁纸
-- 季节历法：气象学（3/1、6/1、9/1、12/1）、天文学（3/20、6/21、9/22、12/21）、自定义 MM-DD
-- 北半球 / 南半球 / 按纬度自动判断
-- 每个季节可选内置图集、HEIC 文件或自定义文件夹；HEIC / 文件夹可为每个时段单独选图
-- 保留原扩展的 10 个日间时段、网络定位、自定义经纬度、HEIC 导入、登录屏壁纸、动态渐变背景
-- 若本机已安装原版 `cinnamon-dynamic-wallpaper@TobiZog`，会自动复用它的 12 套内置图（aurora、island、lakeside 等）
-- 自带每季 9 张占位图，不依赖原版图集也能立刻跑起来
+## Features
 
-## 安装
+- A dedicated wallpaper set for each of spring / summer / autumn / winter
+- Season calendar: meteorological (Mar 1, Jun 1, Sep 1, Dec 1), astronomical (Mar 20, Jun 21, Sep 22, Dec 21), or custom MM-DD
+- Northern / southern hemisphere, or auto-detected from latitude
+- Each season can use a built-in image set, a HEIC file, or a custom folder; HEIC / folder sources let you pick the photo for each period
+- Keeps the original 10 daytime periods, network location, custom latitude/longitude, HEIC import, login-screen wallpaper and dynamic gradient background
+- If the original `cinnamon-dynamic-wallpaper@TobiZog` is installed, its 12 built-in image sets (aurora, island, lakeside, ...) are reused automatically
+- Ships 9 placeholder images per season, so it works right away without the original image sets
+
+## Installation
 
 ```bash
 cd cinnamon-seasonal-wallpaper
 ./install.sh
 ```
 
-或手动复制：
+Or copy manually:
 
 ```bash
 cp -r cinnamon-seasonal-wallpaper@polaris ~/.local/share/cinnamon/extensions/
 ```
 
-然后：
+Then:
 
-1. 打开「系统设置 → 扩展」
-2. 启用 **Cinnamon Seasonal Wallpaper**
-3. 点齿轮打开配置窗口
-4. 在 **壁纸** 页为春夏秋冬各选一套图（内置图集、HEIC 或自定义文件夹），点「应用 / 确定」
-5. HEIC / 自定义文件夹会显示 10 个时段下拉框，可为每个时段单独选图
-6. 关掉「启用四季壁纸」后，同一页恢复原来的全年图集 / HEIC / 源文件夹
+1. Open System Settings → Extensions
+2. Enable **Cinnamon Seasonal Wallpaper**
+3. Click the gear icon to open the settings window
+4. On the **Wallpapers** page, choose a set for each season (built-in image set, HEIC, or custom folder), then click Apply / OK
+5. HEIC / custom folder sources show 10 period dropdowns, so you can pick a photo for each period
+6. Turn off "Enable seasonal wallpaper" and the same page reverts to the year-round image set / HEIC / source folder
 
-依赖：Python 3、GTK 3、PyGObject、Pillow。HEIC 导入需要 ImageMagick。界面已带简体中文，跟随系统语言显示。
+Dependencies: Python 3, GTK 3, PyGObject, Pillow. HEIC import requires ImageMagick. The UI ships with Simplified Chinese translations and follows the system language.
 
-## 季节怎么判定
+## How seasons are determined
 
-默认气象学、北半球：
+Defaults to meteorological, northern hemisphere:
 
-| 季节 | 起始 |
+| Season | Starts |
 | --- | --- |
-| 春 | 3 月 1 日 |
-| 夏 | 6 月 1 日 |
-| 秋 | 9 月 1 日 |
-| 冬 | 12 月 1 日 |
+| Spring | March 1 |
+| Summer | June 1 |
+| Autumn | September 1 |
+| Winter | December 1 |
 
-南半球会把春/秋、夏/冬对调。Hemisphere 选 `auto` 时，用定位页的纬度判断（纬度 < 0 视为南半球）。
+The southern hemisphere swaps spring/autumn and summer/winter. When Hemisphere is `auto`, the latitude from the Location page is used (latitude < 0 means southern hemisphere).
 
-每个季节的图源：
+Image source per season:
 
-1. 选 **Image Set**：优先用本扩展或原版 CDW 的同名图集
-2. 选 **HEIC file**：导入 HEIC，解压到该季节自己的目录，再为 10 个时段选图
-3. 选 **Source Folder**：用该文件夹里的 jpg/png，同样可为每个时段单独选图
-4. 都找不到时，回退到 `res/images/seasons/<季节>/` 占位图
+1. **Image Set**: uses the same-named set from this extension or the original CDW, if available
+2. **HEIC file**: imports a HEIC, extracts it into that season's own folder, then lets you pick images for the 10 periods
+3. **Source Folder**: uses the jpg/png files in that folder, and likewise lets you pick per period
+4. If none is found, it falls back to the placeholder images in `res/images/seasons/<season>/`
 
-文件夹里的文件名如果是 `1.jpg` … `9.jpg`，会沿用原扩展的时段映射（夜=9，黎明=1，…）。否则按文件名排序，循环填满 10 个时段。
+If files in the folder are named `1.jpg` … `9.jpg`, the original period mapping is kept (night = 9, dawn = 1, ...). Otherwise files are sorted by name and cycled to fill all 10 periods.
 
-## 调试
+## Debugging
 
-配置窗口：
+Settings window:
 
 ```bash
 python3 ~/.local/share/cinnamon/extensions/cinnamon-seasonal-wallpaper@polaris/5.4/src/main.py
 ```
 
-只刷新一次壁纸：
+Refresh the wallpaper once:
 
 ```bash
 python3 ~/.local/share/cinnamon/extensions/cinnamon-seasonal-wallpaper@polaris/5.4/src/main.py loop
 ```
 
-日志可看 Melange（Super + L）。
+Logs: Melange (Super + L).
 
-## 和原扩展的关系
+## Relationship to the original extension
 
-架构、日间时段算法、Glade 配置窗口都沿用 TobiZog 的实现（GPL-3.0）。本扩展使用独立 UUID，可与原扩展并存；不要同时启用两个，否则会抢桌面壁纸。
+The architecture, daytime period algorithm and Glade settings window follow TobiZog's implementation (GPL-3.0). This extension uses its own UUID and can coexist with the original; do not enable both at once, or they will fight over the desktop wallpaper.
 
-## 许可证
+## License
 
-GPL-3.0。原项目版权归 Tobias / TobiZog。
+GPL-3.0. The original project's copyright belongs to Tobias / TobiZog.
